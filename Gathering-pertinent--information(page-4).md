@@ -1,4 +1,11 @@
 An electric motor is an electrical machine that converts electrical energy into mechanical . Most electric motors operate through the interaction between the motor's magnetic field and winding currents to generate force in the form of rotation. Electric motors can be powered by direct current (DC) sources, such as from batteries, motor vehicles or rectifiers, or by alternating current (AC) sources, such as a power grid, inverters or electrical generators. An electric generator is mechanically identical to an electric motor, but operates in the reverse direction, accepting mechanical energy (such as from flowing water) and converting this mechanical energy into electrical energy.
+# potentiometer
+A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.
+![potentiometer](https://www.google.com/url?sa=i&source=imgres&cd=&cad=rja&uact=8&ved=2ahUKEwifotTPxpjgAhWDfysKHfxcCJcQjRx6BAgBEAU&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPotentiometer&psig=AOvVaw2btUPm-itwcTQUyV3mb41_&ust=1549042361860820)
+# breadboard
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
+
+![breadboard](https://www.google.com/url?sa=i&source=imgres&cd=&ved=2ahUKEwj4pKvHx5jgAhXHWisKHX-GCGoQjRx6BAgBEAU&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBreadboard&psig=AOvVaw3CmYCDHb6YBYu6PY11iRRa&ust=1549042609103256)
 
 11.Make sure that the information you collect are recent enough.
 
