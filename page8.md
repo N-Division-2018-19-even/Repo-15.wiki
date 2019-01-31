@@ -10,9 +10,9 @@ At the end of the report include the reference section. Examples on how various 
 [3]Embrey, D. E., Kontogiannis, T., Green, M.  (1994).  Preventing Human Error in Process Safety. Centre for Chemical Process Safety CCP.  New York, NY:   American Institute of Chemical Engineers. 
 ### Example 4 - Web Page: Author of web page (if available).  (Date of publication). Title of web page. Retrieved from URL (web address).
 [4]Knaresboro, T.  (August 31, 2010).  How to Make the Perfect French Fry.  Retrieved from http://www.popularmechanics.com/science/how-to-make-the-perfect-french-fry.
-2016 dictonary.com, http://www.dictionary.com/browse/bibliography
-https://c1.staticflickr.com/1/563/32126678760_67fd7b1cec_o.jpg
-https://lh3.googleusercontent.com/OYdK9Pv1pdk/UvTeE_XO5DI/AAAAAAAAA4Q/IK0BeTZZJM4/w530-h398-n/dvorniki.gif
+[5]2016 dictonary.com, http://www.dictionary.com/browse/bibliography
+[6]https://c1.staticflickr.com/1/563/32126678760_67fd7b1cec_o.jpg
+[7]https://lh3.googleusercontent.com/OYdK9Pv1pdk/UvTeE_XO5DI/AAAAAAAAA4Q/IK0BeTZZJM4/w530-h398-n/dvorniki.gif
 Please note that the below mentioned citations are wrong and should not be included in bibliography, since they are search engines. The references should include the web address of the page from which you have retrieved the information.
-www.google.com (This is wrong way of citation)
-www.wikipedia.com (This is wrong way of citation)
+[8]www.google.com (This is wrong way of citation)
+[9]www.wikipedia.com (This is wrong way of citation)
