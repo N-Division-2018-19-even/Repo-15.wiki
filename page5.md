@@ -17,5 +17,5 @@ https://youtu.be/NWABG4oN5j4
 This workshop by AerotriX gives you an opportunity to understand the theory behind the functioning of aircraft and aircraft design. It makes you innovate by coming up with your own design of an RC aircraft and fabricate it from scratch. An interactive lecture session and design session helps you design your own aircraft.
 https://youtu.be/y-1vMKdC2jM
 
-Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
