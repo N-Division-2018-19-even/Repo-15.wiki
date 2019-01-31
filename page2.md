@@ -6,6 +6,26 @@
 	forums.adafruit.com 
 	forum.arduino.cc
 	YouTube
+
+https://www.youtube.com/watch?v=rejZmqRrKMc
+
+https://www.youtube.com/watch?v=9evF9PnZ3dw
+
+https://www.youtube.com/watch?v=SA9J7VhiUuI
+
+https://www.youtube.com/watch?v=dGzfg46fG6k(using raspberry pi3)
+
+https://www.youtube.com/watch?v=KIu-eQT7Jtk(using raspberry pi3)
+
+## sites for gesture controlled robots using raspberry pi
+http://www.circuitstoday.com/gesture-controlled-robot-raspberry-pi
+
+https://www.hackster.io/jithinsanal1610/advanced-gesture-controlled-robot-using-raspberry-pi-40e0f4
+
+https://www.instructables.com/id/Gesture-Based-Raspberry-Pi-Robot-With-Arduino/(using both raspberry pi and arduino)
+
+https://electronicsforu.com/electronics-projects/hardware-diy/wireless-gesture-controlled-robot
+ 
 −	After referring above mentioned portals fill the table 1.1
 10.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 ## 1._**INTERGATED CIRCUITS**_:
