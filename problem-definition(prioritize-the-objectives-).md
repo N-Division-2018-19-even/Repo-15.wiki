@@ -7,7 +7,7 @@ recoil must be minimum|1|0|0||1|1
 locomotion must be smooth|1|0|0|1||1
 easy to use|0|0|0|0|0|
 
-rank of the objectives
+### rank of the objectives
 1. electrical safety
 2. hitting the target
 3. recoil
