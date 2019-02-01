@@ -13,9 +13,9 @@ https://www.youtube.com/watch?v=9evF9PnZ3dw
 
 https://www.youtube.com/watch?v=SA9J7VhiUuI
 
-https://www.youtube.com/watch?v=dGzfg46fG6k(using raspberry pi3)
+https://www.youtube.com/watch?v=dGzfg46fG6k(using Raspberry Pi3)
 
-https://www.youtube.com/watch?v=KIu-eQT7Jtk(using raspberry pi3)
+https://www.youtube.com/watch?v=KIu-eQT7Jtk(using Raspberry Pi3)
 
 ## Sites for gesture controlled robots using Raspberry Pi
 http://www.circuitstoday.com/gesture-controlled-robot-raspberry-pi
