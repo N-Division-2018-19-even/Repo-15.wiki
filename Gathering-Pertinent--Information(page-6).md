@@ -4,7 +4,7 @@ An added feature allows the camera to move in the direction of the user’s head
 ## Fire Extinguishing Robot
 Many major accidents are averted by extinguishing fire at an early stage. The aim in this next project is to build a robot that can detect and extinguish fire. This fire extinguishing robot is a prototype of the actual one. Sensors used here are simple infrared (IR) photodiodes that detect IR rays coming out of the fire
 ## Wireless Gesture-Controlled Robot
-In this project, we are going to control a robot wirelessly using hand gestures. This is an easy, user-friendly way to interact with robotic systems and robots. An accelerometer detects the tilting position. A microcontroller gets different analogue values and generates command signals to control the robot. Robotic arms used for welding or handling hazardous materials are other implementations of this concept.
+In this project, we are going to control a robot wirelessly using hand gestures. An accelerometer detects the tilting position. A microcontroller gets different analogue values and generates command signals to control the robot. Robotic arms used for welding or handling hazardous materials are other implementations of this concept.
  
 
 8.Calculate cost estimation for the existing solution.
