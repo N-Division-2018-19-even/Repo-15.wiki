@@ -1,8 +1,8 @@
-sl|observation and from lit.survey|requirements
+sl|Observation and from lit.survey|Requirements
 -|-|-
-1.|cost of the tank|as minimum as it could be without major losses 
-2.|size of the tank should be very large|so it would be easy to carry 
-3.|it should shoot the target accurately|
-4.|the material should be strong |so that it does not brake
-5.|it should be easy to use |so as to use it more efficiently
+1.|Cost of the tank|As minimum as it could be without major losses 
+2.|Size of the tank should be very large|So it would be easy to carry 
+3.|It should shoot the target accurately|
+4.|The material should be strong |So that it does not brake
+5.|It should be easy to use |So as to use it more efficiently
  
