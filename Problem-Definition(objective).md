@@ -4,6 +4,9 @@ Rohan(1471),Manoj(1427),Vrushabh(1420),Smijil(1423)
 Exploration Faculty
 ## Users : 
 Science Museum
+## NEED STATEMENT 
+### Gesture Based Robotics
+Gesture based robotics is slowly gaining its momentum in industrial applications. A science museum is interested in showcasing this new trend.
 
 Sl|Questions such as|This Question helps the designer to|
 -|-|-
