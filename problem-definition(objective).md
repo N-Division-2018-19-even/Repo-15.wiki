@@ -1,13 +1,13 @@
-## designers : 
-rohan(),manoj(),vrushabh(),smijil(1423)
-## clients : 
-exploration faculty
-## users : 
-science museum
+## Designers : 
+Rohan(1471),Manoj(1427),Vrushabh(1420),Smijil(1423)
+## Clients : 
+Exploration Faculty
+## Users : 
+Science Museum
 
-sl|Questions such as|this Question helps the designer to|
+sl|Questions such as|This Question helps the designer to|
 -|-|-
-1.|enhance audience experience,integrated digital into the visitor experience|objective
-2.|create an extraordinary center piece digital|objective
-3.|provide digital experience through the digital labs|objective 
-4.|increase access through digitlisation of the collection|objective
+1.|Enhance audience experience,integrated digital into the visitor experience|Objective
+2.|Create an extraordinary center piece digital|Objective
+3.|Provide digital experience through the digital labs|Objective 
+4.|Increase access through digitlisation of the collection|Objective
