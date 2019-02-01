@@ -1,5 +1,5 @@
 # Cost Approximation
-|Product|Price|
+|**Product**|**Price**|
 |-------|-----|
 |Raspberry Pi mother board|3050|
 |IR sensor|200|
@@ -19,4 +19,4 @@
 |Resistor box|275|
 |Raspberry Pi camera|600|
 |Gyroscope/IMU sensor|200|
-|TOTAL|7000|
+|**TOTAL**|**7000**|
