@@ -4,12 +4,12 @@ Before you can go further in the design process, you need to collect all the inf
 	Search through internet, YouTube videos, journals, patents, books, local shops and online sites and collect 
        information about existing products.
 2.	What are the existing solutions to the problem?
-1.   Gesture based Robotics
-2.   Mobile Robotics
-3.	Bluetooth Robotics
-4.	Voice controlled Robotics Project
-5.	Sensor Guided Robotics Project
-6.	WiFi controlled Robotics Project
-7.	Swarm Robotics Project
-8.	Maze Solver Robot
+* Gesture based Robotics
+* Mobile Robotics
+* Bluetooth Robotics
+* Voice controlled Robotics Project
+* Sensor Guided Robotics Project
+* WiFi controlled Robotics Project
+* Swarm Robotics Project
+* Maze Solver Robot
 
