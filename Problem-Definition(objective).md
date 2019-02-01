@@ -5,7 +5,7 @@ Exploration Faculty
 ## Users : 
 Science Museum
 
-sl|Questions such as|This Question helps the designer to|
+Sl|Questions such as|This Question helps the designer to|
 -|-|-
 1.|Enhance audience experience,integrated digital into the visitor experience|Objective
 2.|Create an extraordinary center piece digital|Objective
