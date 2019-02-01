@@ -1,5 +1,5 @@
 ## designers : 
-smijil(1423),rohan(),manoj(),vrushabh()
+rohan(),manoj(),vrushabh(),smijil(1423)
 ## clients : 
 exploration faculty
 
