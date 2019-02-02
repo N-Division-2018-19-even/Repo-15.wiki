@@ -15,6 +15,7 @@ Sl|Questions such as|This Question helps the designer to|
 3.|Provide digital experience through the digital labs|Objective 
 4.|Increase access through digitlisation of the collection|Objective
 
+### Clients Objectives
 sl|Objectives
 -|-
 1.|Cost of the tank should be feasible
@@ -37,3 +38,74 @@ sl|Objectives
 9. How strong must the tank be?
 (Like what conditions the tank must sustain)
 10. Any extra specifications the client whats?
+
+## Constraints
+sl|QUESTIONS SUCH AS|CONSTRAINTS
+-|-|-
+1.|Line of sight(20 feet)|Constraints
+2.|Number of gestures(less then 12)|Constraints 
+3.|Range of wireless transmission(5m)|Constraints 
+4.|Size of the tank(18 by 12 by 12 inches)|Constraints
+ 
+
+## Functions required 
+1. Auto location of target.
+2. It has to be gesture controlled.
+3. Temperature and humidity detection.
+4. Imaging.
+5. Body of the tank must be fire resistant.
+
+sl|Observation and from lit.survey|Requirements
+-|-|-
+1.|Cost of the tank|As minimum as it could be without major losses 
+2.|Size of the tank should be very large|So it would be easy to carry 
+3.|It should shoot the target accurately|Auto location of the target
+4.|The material should be strong |So that it does not brake
+5.|It should be easy to use |So as to use it more efficiently
+
+### Prioritizing Objectives
+Objectives|Cost|Electrical safety|Target must be hit|Recoil must be minimum|Locomotion must be smooth|Easy to use
+-|-|-|-|-|-|-
+Cost||0|0|0|0|1
+Electrical safety|1||1|1|1|1
+Target must be hit|1|0||1|1|1
+Recoil must be minimum|1|0|0||1|1
+Locomotion must be smooth|1|0|0|1||1
+Easy to use|0|0|0|0|0|
+
+### Rank of the objectives
+1. Electrical safety
+2. Hitting the target
+3. Recoil
+4. Locomotion
+5. Cost
+6. Easy to use
+
+## Problem Definition(problem definition version 1.1)
+
+Design a tank that is electrically well insulated,is safe with enough space to store missiles and easy to use and affordable.
+
+## Problem Definition ( version 1.2)
+
+### constraints 
+1. Cost
+2. Number of gestures 
+3. Range of the wireless transmission 
+4. Size of the tank 
+5. Line of sight 
+
+Definition : Design a tank that is electrically well insulated, is safe with enough space to store missiles and easy to use,with specific number of gestures, range of wireless transmission, size of the tank and line of sight and affordable.
+
+## Problem Definition(version 1.3)
+
+### Functions
+1. It has to be gesture controlled.
+2. Auto location of target 
+3. Temperature and humidity detection 
+4. Imaging 
+5. The body of the tank must be fire resistant
+
+Definition ( version 1.3) : 
+Design a tank that is gesture controlled, electrically well insulated, is safe with enough space to store missiles
+and easy to use, with specific number of gestures, limited range of wireless transmission, limited size of the tank
+and limited line of sight with features auto location of target, sense of temperature and humidity (detection), image modulation, the body must be fire resistant and has to be build in an affordable range of price. 
