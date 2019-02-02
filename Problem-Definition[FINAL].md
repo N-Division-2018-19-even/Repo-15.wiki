@@ -1,5 +1,8 @@
 ## Designers : 
-Rohan(1471),Manoj(1427),Vrushabh(1420),Smijil(1423)
+* Rohan(1471)
+* Manoj(1427)
+* Vrushabh(1420)
+* Smijil(1423)
 ## Clients : 
 Exploration Faculty
 ## Users : 
