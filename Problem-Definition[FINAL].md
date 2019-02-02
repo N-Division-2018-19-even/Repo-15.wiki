@@ -4,7 +4,7 @@
 * Vrushabh(1420)
 * Smijil(1423)
 ## Clients : 
-Mr.Sanjeev Kavale
+Mr. Sanjeev Kavale
 ## Users : 
 Science Museum
 ## NEED STATEMENT 
@@ -16,7 +16,7 @@ Sl|Questions such as|This Question helps the designer to|
 1.|Enhance audience experience,integrated digital into the visitor experience|Objective
 2.|Create an extraordinary center piece digital|Objective
 3.|Provide digital experience through the digital labs|Objective 
-4.|Increase access through digitlisation of the collection|Objective
+4.|Increase access through digitalization of the collection|Objective
 
 ### Clients Objectives
 sl|Objectives
@@ -48,7 +48,7 @@ sl|QUESTIONS SUCH AS|CONSTRAINTS
 1.|Line of sight(20 feet)|Constraints
 2.|Number of gestures(less then 12)|Constraints 
 3.|Range of wireless transmission(5m)|Constraints 
-4.|Size of the tank(18 by 12 by 12 inches)|Constraints
+4.|Size of the tank(18 inches*12 inches*12 inches)|Constraints
  
 
 ## Functions required 
@@ -84,7 +84,7 @@ Easy to use|0|0|0|0|0|
 5. Cost
 6. Easy to use
 
-## Problem Definition(problem definition version 1.1)
+## Problem Definition( version 1.1)
 
 Design a tank that is electrically well insulated,is safe with enough space to store missiles and easy to use and affordable.
 
