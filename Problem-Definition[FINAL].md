@@ -29,18 +29,18 @@ sl|Objectives
 6.|The movement of the tank must be smooth
  
 ## Questions asked to the client
-1. What would be the line of sight?
-2. Do you need visibility/night operation?
-3. What range of wireless transmission would be needed?
-4. What number of gestures would you feel comfortable to use?
-5. What type of mode of locomotion would be needed?
-6. How should be the movement of the missile launcher?
-(This includes the vertical and horizontal movement of the launcher on the tank)
-7. What should be the shape of the missile?
-8. What should be specifications of the missile to be launched?
-9. How strong must the tank be?
-(Like what conditions the tank must sustain)
-10. Any extra specifications the client whats?
+sl|questions|answers
+-|-|-
+1.| What would be the line of sight?|
+2.| Do you need visibility/night operation?|
+3.|What range of wireless transmission would be needed?|
+4.| What number of gestures would you feel comfortable to use?|
+5.| What type of mode of locomotion would be needed?|
+6.| How should be the movement of the missile launcher?(This includes the vertical and horizontal movement of the launcher on the tank)|
+7.| What should be the shape of the missile?|
+8.|What should be specifications of the missile to be launched?|
+9.| How strong must the tank be?(Like what conditions the tank must sustain)|
+10.|Any extra specifications the client whats?|
 
 ## Constraints
 sl|QUESTIONS SUCH AS|CONSTRAINTS
@@ -67,22 +67,19 @@ sl|Observation and from lit.survey|Requirements
 5.|It should be easy to use |So as to use it more efficiently
 
 ### Prioritizing Objectives
-Objectives|Cost|Electrical safety|Target must be hit|Recoil must be minimum|Locomotion must be smooth|Easy to use
--|-|-|-|-|-|-
-Cost||0|0|0|0|1
-Electrical safety|1||1|1|1|1
-Target must be hit|1|0||1|1|1
-Recoil must be minimum|1|0|0||1|1
-Locomotion must be smooth|1|0|0|1||1
-Easy to use|0|0|0|0|0|
+Objectives|Cost|Target must be hit|Recoil must be minimum|Locomotion must be smooth|total score
+-|-|-|-|-|-
+Cost||0|0|0|0
+Target must be hit|1||1|1|4
+Recoil must be minimum|1|0||1|3
+Locomotion must be smooth|1|0|1||2
 
 ### Rank of the objectives
-1. Electrical safety
-2. Hitting the target
-3. Recoil
-4. Locomotion
-5. Cost
-6. Easy to use
+1. Hitting the target
+2. Recoil
+3. Locomotion
+4. Cost
+
 
 ## Problem Definition( version 1.1)
 
