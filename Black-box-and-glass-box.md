@@ -7,10 +7,10 @@ Definition ( version 1.3) : Design a tank that is gesture controlled, electrical
 ## Function structure:
 functions|uses 
 -|-
-sensors|collection of data,data transmission,data reception,data processing
-sensors in locomotion|sensor IR,transmission of signals,proper locomotion
-coding of programs|insertion of codes,auto-location of targets,codes for fixing the targets,code for launching missiles
-movement of missile launching unit|vertical movement(upward and downward),horizontal movement(left and right),free angle movement 
+sensors|collection of data, data transmission, data reception & data processing
+sensors in locomotion|sensor IR, transmission of signals & proper locomotion
+coding of programs|insertion of codes, auto-location of targets, codes for fixing the targets & code for launching missiles
+movement of missile launching unit|vertical movement(upward and downward), horizontal movement(left and right) & free angle movement 
 
 ## Functions and user interaction:
 Function|user interaction
