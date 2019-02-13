@@ -14,8 +14,10 @@ movement of missile launching unit|vertical movement(upward and downward), horiz
 
 ## Functions and user interaction:
 Function|user interaction
+data collection:
+user actions|system behavior
 -|-
-sensors|
+|
 sensors in locomotion|
 coding of programs|
 movement of the missile launching unit|
@@ -28,5 +30,7 @@ movement of the missile launching unit|
 Functions|means 1| means 2|means 3
 -|-|-|-
 sensors|sensors|on-line nitrogen analyzers| triggering configured scenes
-locomotion|chain drives|
+locomotion|chain drives|normal wheels|
+coding|raspberry pi|aurdino|Onion Omega2Plus
+
           
