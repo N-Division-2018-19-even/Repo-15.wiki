@@ -24,7 +24,7 @@ movement of the missile launching unit|
 
 ## Glass box:
 
-![screenshot 14](https://user-images.githubusercontent.com/46953458/52637306-e4617180-2ef4-11e9-81e8-6bd6fbbb154b.png)
+![screenshot 16](https://user-images.githubusercontent.com/46953458/52698694-0c56e080-2f9a-11e9-92cc-31cce32da3ce.png)
 
 ## Morphological chart:
 Functions|means 1| means 2|means 3
