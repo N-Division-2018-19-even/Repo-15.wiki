@@ -2,7 +2,7 @@ Definition ( version 1.3) : Design a tank that is gesture controlled, electrical
 
 ## black box
 
-![](![screenshot 12](https://user-images.githubusercontent.com/46953458/52635029-c55fe100-2eee-11e9-96bb-ccfb95d7c564.png))
+![screenshot 12](https://user-images.githubusercontent.com/46953458/52635029-c55fe100-2eee-11e9-96bb-ccfb95d7c564.png)
 
 ## Function structure:
 functions|uses 
