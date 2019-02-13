@@ -17,7 +17,7 @@ Function|user interaction
 data collection:
 user actions|system behavior
 -|-
-|
+data input|data collection(humidity,imaging etc)
 sensors in locomotion|
 coding of programs|
 movement of the missile launching unit|
