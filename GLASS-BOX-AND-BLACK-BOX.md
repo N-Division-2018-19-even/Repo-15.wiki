@@ -20,6 +20,7 @@ sensors in locomotion|
 coding of programs|
 movement of the missile launching unit|
 ## Glass box:
+
 ![Uploading Screenshot (15).png…]()
 
 ## Morphological chart:
