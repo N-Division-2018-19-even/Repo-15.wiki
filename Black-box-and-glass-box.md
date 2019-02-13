@@ -32,5 +32,5 @@ Functions|means 1| means 2|means 3
 sensors|sensors|on-line nitrogen analyzers| triggering configured scenes
 locomotion|chain drives|normal wheels|
 coding|raspberry pi|aurdino|Onion Omega2Plus
-
+movement of missile launching unit|Ring laser gyroscope|Flux switching alternator|Electronic counter-countermeasure
           
