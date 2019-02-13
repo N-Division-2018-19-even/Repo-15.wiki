@@ -15,12 +15,13 @@ movement of missile launching unit|vertical movement(upward and downward), horiz
 ## Functions and user interaction:
 Function|user interaction
 data collection:
+
 user actions|system behavior
 -|-
 data input|data collection(humidity,imaging etc)
-sensors in locomotion|
-coding of programs|
-movement of the missile launching unit|
+sensors in locomotion|it helps the tank to analysis the path
+coding of programs|it performs the functions such as auto-location,fixing and hitting the target
+movement of the missile launching unit|it gives the tank flexibility to shoot
 
 ## Glass box:
 
