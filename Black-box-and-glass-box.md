@@ -25,8 +25,11 @@ movement of the missile launching unit|
 ![screenshot 14](https://user-images.githubusercontent.com/46953458/52637306-e4617180-2ef4-11e9-81e8-6bd6fbbb154b.png)
 
 ## Morphological chart:
-Functions|means 1| means 2|means 3
+Functions|alternative 1|alternative 2|alternative 3
 -|-|-|-
 sensors|sensors|on-line nitrogen analyzers| triggering configured scenes
-locomotion|chain drives|
+locomotion|chain drives|normal wheels|
+codes|raspberry pi|aurdino|Onion Omega2Plus
+movement of launching unit|Ring laser gyroscope|Flux switching alternator|Electronic counter-countermeasure
+
           
