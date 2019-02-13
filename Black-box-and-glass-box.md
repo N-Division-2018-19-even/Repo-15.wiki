@@ -12,6 +12,11 @@ sensors in locomotion|sensor IR, transmission of signals & proper locomotion
 coding of programs|insertion of codes, auto-location of targets, codes for fixing the targets & code for launching missiles
 movement of missile launching unit|vertical movement(upward and downward), horizontal movement(left and right) & free angle movement 
 
+
+## Functional Tree:
+
+![screenshot 18](https://user-images.githubusercontent.com/46933088/52700869-f0a20900-2f9e-11e9-9081-098efa4d9d0f.png)
+
 ## Functions and user interaction:
 Function|user interaction
 data collection:
