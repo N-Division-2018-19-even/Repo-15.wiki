@@ -52,11 +52,11 @@ sl|QUESTIONS SUCH AS|CONSTRAINTS
  
 
 ## Functions required 
-1. Auto location of target.
-2. It has to be gesture controlled.
-3. Temperature and humidity detection.
-4. Imaging.
-5. Body of the tank must be fire resistant.
+1.The gesture must be limited.
+2.The operation of the bot must be easy.
+3.The bot must able to shoot in projectile motion.
+4.The bot rotates from 20 to 160 degrees.
+
 
 sl|Observation and from lit.survey|Requirements
 -|-|-
@@ -99,11 +99,10 @@ Definition : Design a tank that is electrically well insulated, is safe with eno
 ## Problem Definition(version 1.3)
 
 ### Functions
-1. It has to be gesture controlled.
-2. Auto location of target 
-3. Temperature and humidity detection 
-4. Imaging 
-5. The body of the tank must be fire resistant
+1.The gesture must be limited.
+2.The operation of the bot must be easy.
+3.The bot must able to shoot in projectile motion.
+4.The bot rotates from 20 to 160 degrees.
 
 Definition ( version 1.3) : 
 Design a tank that is gesture controlled, electrically well insulated, is safe with enough space to store missiles
